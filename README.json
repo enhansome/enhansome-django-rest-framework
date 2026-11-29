@@ -38,8 +38,8 @@
                 "id": 10176112,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:52:58Z",
-                "open_issues": 59,
+                "last_commit": "2026-11-28T23:04:06Z",
+                "open_issues": 51,
                 "owner": "django-oauth",
                 "repo": "django-oauth-toolkit",
                 "stars": 3348,
@@ -588,7 +588,7 @@
                 "open_issues": 234,
                 "owner": "tfranzel",
                 "repo": "drf-spectacular",
-                "stars": 2873,
+                "stars": 2874,
                 "topics": [
                   "django",
                   "documentation-generator",
@@ -1043,7 +1043,7 @@
                 "id": 1257507925,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:00:23Z",
+                "last_commit": "2026-11-29T00:40:18Z",
                 "open_issues": 33,
                 "owner": "LogBrewCo",
                 "repo": "sdk",
@@ -1604,8 +1604,8 @@
                 "id": 1298571736,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T13:23:53Z",
-                "open_issues": 30,
+                "last_commit": "2026-11-28T15:57:36Z",
+                "open_issues": 15,
                 "owner": "FROWNINGdev",
                 "repo": "orm-lens",
                 "stars": 114,
@@ -1713,7 +1713,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:57:47.825Z",
+    "last_updated": "2026-11-29T01:40:48.388Z",
     "original_repository_info": {
       "archived": false,
       "description": " 💻😍Tools, processes and resources you need to create an awesome API with Django REST Framework",
