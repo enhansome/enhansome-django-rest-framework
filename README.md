@@ -61,9 +61,9 @@
 
 ### Documentation
 
-* [drf-yasg](https://github.com/axnsan12/drf-yasg) ⭐ 3,546 | 🐛 218 | 🌐 Python | 📅 2026-11-23: Alternative OpenAPI Generator for Django REST Framework with response schema support
+* [drf-yasg](https://github.com/axnsan12/drf-yasg) ⭐ 3,547 | 🐛 218 | 🌐 Python | 📅 2026-11-23: Alternative OpenAPI Generator for Django REST Framework with response schema support
 * [Cortex](https://github.com/cortex-docs/cortex) ⭐ 3,284 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-06: Generate interactive API documentation, typed SDKs, and MCP servers from the OpenAPI schema produced by Django REST Framework.
-* [drf-spectacular](https://github.com/tfranzel/drf-spectacular) ⭐ 2,875 | 🐛 234 | 🌐 Python | 📅 2026-10-23: Sane and flexible OpenAPI 3.0 schema generation for Django REST framework
+* [drf-spectacular](https://github.com/tfranzel/drf-spectacular) ⭐ 2,874 | 🐛 234 | 🌐 Python | 📅 2026-10-23: Sane and flexible OpenAPI 3.0 schema generation for Django REST framework
 * [drf-openapi-tester](https://github.com/snok/drf-openapi-tester) ⚠️ Archived: Test drf test responses against OpenAPI/Swagger documentation.
 
 ### Routing
@@ -84,14 +84,14 @@
 ### Visualization
 
 * [django-rest-pandas](https://github.com/wq/django-rest-pandas) ⭐ 1,276 | 🐛 9 | 🌐 Python | 📅 2026-02-10: Serves up Pandas dataframes via the Django REST Framework for use in client-side (i.e. d3.js) visualizations and offline analysis (e.g. Excel)
-* [django-rest-framework-gis](https://github.com/djangonauts/django-rest-framework-gis) ⭐ 1,131 | 🐛 32 | 🌐 Python | 📅 2026-11-30: Geographic add-ons for Django REST Framework
-* [drf-renderer-xlsx](https://github.com/wharton/drf-renderer-xlsx) ⭐ 244 | 🐛 9 | 🌐 Python | 📅 2026-11-24: Allows you to create XLSX for Django REST Framework
+* [django-rest-framework-gis](https://github.com/djangonauts/django-rest-framework-gis) ⭐ 1,131 | 🐛 34 | 🌐 Python | 📅 2026-12-01: Geographic add-ons for Django REST Framework
+* [drf-renderer-xlsx](https://github.com/wharton/drf-renderer-xlsx) ⭐ 244 | 🐛 9 | 🌐 Python | 📅 2026-12-01: Allows you to create XLSX for Django REST Framework
 
 ### Logging
 
 * [drf-api-tracking](https://github.com/lingster/drf-api-tracking) ⭐ 287 | 🐛 41 | 🌐 Python | 📅 2024-07-26: Provides a Django model and DRF view mixin that work together to log Django Rest Framework requests to the database.
 * [django-requestlogs](https://github.com/Raekkeri/django-requestlogs) ⭐ 64 | 🐛 4 | 🌐 Python | 📅 2025-03-05: Package providing middleware and other helpers for audit logging.
-* [logbrew-django](https://github.com/LogBrewCo/sdk/tree/main/python/logbrew_django) ⭐ 7 | 🐛 38 | 🌐 JavaScript | 📅 2026-11-30: Error monitoring for Django and DRF. Unhandled errors show up in LogBrew with the request and the logs around them.
+* [logbrew-django](https://github.com/LogBrewCo/sdk/tree/main/python/logbrew_django) ⭐ 7 | 🐛 41 | 🌐 JavaScript | 📅 2026-12-02: Error monitoring for Django and DRF. Unhandled errors show up in LogBrew with the request and the logs around them.
 
 ### Filtering
 
@@ -110,7 +110,7 @@
 * [django-rest-pandas](https://github.com/wq/django-rest-pandas) ⭐ 1,276 | 🐛 9 | 🌐 Python | 📅 2026-02-10: Serves up Pandas dataframes via the Django REST Framework for use in client-side (i.e. d3.js) visualizations and offline analysis (e.g. Excel).
 * [djangorestframework-camel-case](https://github.com/vbabiy/djangorestframework-camel-case) ⭐ 673 | 🐛 44 | 🌐 Python | 📅 2026-07-20: Camel case JSON support for Django REST framework.
 * [django-rest-framework-csv](https://github.com/mjumbewu/django-rest-framework-csv) ⭐ 367 | 🐛 33 | 🌐 Python | 📅 2026-11-30: CSV Tools for Django REST Framework.
-* [drf-excel](https://github.com/wharton/drf-excel) ⭐ 244 | 🐛 9 | 🌐 Python | 📅 2026-11-24: An XLSX spreadsheet renderer for Django REST Framework.
+* [drf-excel](https://github.com/wharton/drf-excel) ⭐ 244 | 🐛 9 | 🌐 Python | 📅 2026-12-01: An XLSX spreadsheet renderer for Django REST Framework.
 * [drf-ujson-renderer](https://github.com/gizmag/drf-ujson-renderer) ⭐ 125 | 🐛 10 | 🌐 Python | 📅 2021-03-16: Django Rest Framework renderer using ujson.
 * [django-rest-framework-xml](https://github.com/jpadilla/django-rest-framework-xml) ⭐ 87 | 🐛 24 | 🌐 Python | 📅 2023-09-18: XML support for Django REST Framework.
 * [rest-framework-latex](https://github.com/mypebble/rest-framework-latex) ⭐ 36 | 🐛 5 | 🌐 Python | 📅 2021-06-10: A LaTeX renderer for Django REST Framework.
@@ -119,12 +119,12 @@
 
 ### Other
 
-* [drf-extensions](https://github.com/chibisov/drf-extensions) ⭐ 1,549 | 🐛 73 | 🌐 Python | 📅 2026-08-06: DRF-extensions is a collection of custom extensions for Django REST Framework
-* [django-rest-framework-json-api](https://github.com/django-json-api/django-rest-framework-json-api) ⭐ 1,254 | 🐛 14 | 🌐 Python | 📅 2026-11-30: Implements most of the JSON API 1.0 spec.
+* [drf-extensions](https://github.com/chibisov/drf-extensions) ⭐ 1,549 | 🐛 74 | 🌐 Python | 📅 2026-12-01: DRF-extensions is a collection of custom extensions for Django REST Framework
+* [django-rest-framework-json-api](https://github.com/django-json-api/django-rest-framework-json-api) ⭐ 1,254 | 🐛 16 | 🌐 Python | 📅 2026-12-01: Implements most of the JSON API 1.0 spec.
 * [django-restql](https://github.com/yezyilomo/django-restql) ⭐ 623 | 🐛 25 | 🌐 Python | 📅 2025-08-13: Turn your API made with Django REST Framework(DRF) into a GraphQL like API.
 * [drf-generators](https://github.com/Brobin/drf-generators) ⭐ 347 | 🐛 11 | 🌐 Python | 📅 2022-10-19: Generate Views, Serializers, and Urls for your Django Rest Framework application.
 * [django-rest-cli](https://github.com/py-universe/django-rest-cli) ⭐ 116 | 🐛 1 | 🌐 Python | 📅 2022-06-11: A CRUD endpoints generator and flexible cookiecutter for rapid REST APIs dev.
-* [django-orm-lens](https://github.com/FROWNINGdev/django-orm-lens) ⭐ 115 | 🐛 20 | 🌐 Python | 📅 2026-11-30: Static analyzer for Django models — sidebar tree, ER diagram, ORM linter, MCP server. Helps trace model shapes that ViewSets and Serializers reason about. No DB, no Django boot.
+* [django-orm-lens](https://github.com/FROWNINGdev/django-orm-lens) ⭐ 114 | 🐛 23 | 🌐 Python | 📅 2026-12-02: Static analyzer for Django models — sidebar tree, ER diagram, ORM linter, MCP server. Helps trace model shapes that ViewSets and Serializers reason about. No DB, no Django boot.
 * [django-rest-localflavor](https://github.com/gilsondev/django-rest-localflavor/) ⭐ 18 | 🐛 9 | 🌐 Python | 📅 2022-12-26: Country-specific Django helpers, to use in Django Rest Framework
 * [django-rest-tsg](https://github.com/jinkanhq/django-rest-tsg) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2024-03-31: A TypeScript code generator for DRF serializers, enums and dataclasses.
 * [drf-sendables](https://github.com/amikrop/drf-sendables) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2025-06-07: User messages for Django REST Framework
@@ -177,4 +177,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
